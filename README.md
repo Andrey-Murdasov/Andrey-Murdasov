@@ -53,6 +53,6 @@
 
 ### 📫 Связь и сотрудничество
 Открыт к задачам на стыке инженерии, автоматизации процессов, аналитики данных и R&D:
-* **Telegram:** [[@murdasov_bot](https://t.me/murdasov_bot)
+* **Telegram:** [@murdasov_bot](https://t.me/murdasov_bot)
 * **Почта:** matematikaokai@gmail.com
 * **Сайт услуг (Сочи и РФ):** [murdasov-engineer.ru](https://murdasov-engineer.ru)
