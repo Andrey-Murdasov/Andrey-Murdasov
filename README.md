@@ -32,7 +32,7 @@
 
 2. **Дашборд мониторинга состояния объектов**  
    Интерактивный аналитический инструмент для контроля динамики показателей, выявления отклонений и проблемных зон на объектах.  
-   *Стек:* Python, Streamlit, Plotly, Pandas. [Демо-версия (Streamlit)](https://asset-monitoring-dashboard-inye9ghggzymbvjkkyhkiv.streamlit.app/).*
+   *Стек:* Python, Streamlit, Plotly, Pandas. [Демо-версия (Streamlit)](https://asset-monitoring-dashboard-inye9ghggzymbvjkkyhkiv.streamlit.app/).
 
 3. **Анализ погодных аномалий Сочи (ETL + SQL + визуализация)**  
    Полный цикл сбора метеоданных через Open-Meteo API, загрузки в PostgreSQL, расчёта Z-оценок и визуализации отклонений температуры и ветра.  
