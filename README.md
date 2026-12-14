@@ -47,7 +47,7 @@
 5. **Классификатор ISSP и серия R&D-исследований**  
    Интерактивный диагностический инструмент для экспресс-классификации галактик по зависимости от тёмной материи и серия воспроизводимых R&D-кейсов на открытых астрофизических базах данных (SDSS, MaNGA) с регистрацией DOI в Zenodo.  
    *Стек:* Python, SciPy, LaTeX.  
-   🌐 [**Исследовательское портфолио (DOI): https://andrey-murdasov.github.io/murdasov-research/**](https://andrey-murdasov.github.io/murdasov-research/)  
+   🌐 [**Исследовательское портфолио (DOI): https://andrey-murdasov.github.io/murdasov-research/**](https://andrey-murdasov.github.io/research/)  
    👉 [Готовый исследовательский инструмент](https://andrey-murdasov.github.io/issp-classifier/)
 
 ---
